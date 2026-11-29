@@ -1,0 +1,18 @@
+{
+ "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+ "name": "io.github.supermarco74/mcp-mcpgarden",
+ "title": "Dati ufficiali italiani per agenti",
+ "description": "Dati ufficiali italiani e bandi pubblici per agenti AI, a pagamento per chiamata con x402 (USDC su Base o Solana) o con credito prepagato. Tassi BCE, cambi EUR, aliquote IVA, codici ATECO 2025, comuni ISTAT, bandi pubblici italiani e inferenza LLM. Ogni valore con la fonte da cui e' stato verificato, la data di vigore e l'ultima verifica: la risposta e' auditabile.",
+ "repository": {
+  "url": "https://github.com/supermarco74/mcp-mcpgarden",
+  "source": "github"
+ },
+ "version": "0.1.0",
+ "websiteUrl": "https://mcpgarden.com",
+ "remotes": [
+  {
+   "type": "streamable-http",
+   "url": "https://mcp.mcpgarden.com/mcp"
+  }
+ ]
+}

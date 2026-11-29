@@ -14,16 +14,28 @@ con x402 (USDC su Base o Solana) o con credito prepagato.
 
 ## Cosa serve per pubblicarlo nel registro MCP
 
-1. Creare un repository pubblico con questi file (`server.json` e questo
-   README).
-2. Sostituire `supermarco74` in `server.json` con l'utente GitHub e
-   `mcp-mcpgarden` con il nome del repository: il nome deve essere
-   `io.github.<utente>/<repo>` e il registro verifica che ne controlliamo
-   lo spazio dei nomi.
-3. Pubblicare con il client ufficiale:
+Pubblicato il **2026-11-29** come `io.github.supermarco74/mcp-mcpgarden`
+(status `active`). Flusso reale (il client `mcp-publisher` citato in
+precedenza non esiste più; il registro si alimenta via API):
+
+1. Repository pubblico `supermarco74/mcp-mcpgarden` con `server.json` e
+   questo README (il registro verifica che l'utente GitHub controlli lo
+   spazio dei nomi `io.github.<utente>/<repo>`).
+2. Vincoli dello schema: `description` e `title` **max 100 caratteri**;
+   `repository.id` è l'ID numerico del repo GitHub.
+3. Pubblicazione:
 
 ```bash
-npx @modelcontextprotocol/mcp-publisher@latest publish
+# 1) JWT del registry scambiato col token GitHub (scope repo)
+JWT=$(curl -sk -X POST -H "Content-Type: application/json" \
+  -d "{\"github_token\":\"$GITHUB_TOKEN\"}" \
+  "https://registry.modelcontextprotocol.io/v0.1/auth/github-at" \
+  | python3 -c "import json,sys;print(json.load(sys.stdin)['registry_token'])")
+# 2) publish (valida prima col POST /v0.1/validate, senza auth)
+curl -sk -X POST -H "Content-Type: application/json" \
+  -H "Authorization: Bearer $JWT" \
+  --data-binary @server.json \
+  "https://registry.modelcontextprotocol.io/v0.1/publish"
 ```
 
 Il registro non ospita il codice, solo i metadati: il server resta dove

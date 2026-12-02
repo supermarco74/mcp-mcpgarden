@@ -3,71 +3,85 @@
  "repository": "https://github.com/mcpgarden/mcp-mcpgarden",
  "clawhub": "https://clawhub.ai/skills/mcpgarden-bandi (e gli altri)",
  "npm": "mcpgarden-api",
+ "nota": "'versione' e' la versione di ClawHub che porta questo contenuto: se il registro e' indietro di una versione, il confronto va fatto con la versione indicata qui.",
  "skill": {
   "mcpgarden-ai-language": {
    "file": "skills/mcpgarden-ai-language/SKILL.md",
    "sha256": "6d6a8e8f82887660985814d3a6d9268cd2a3b153a4587b9cf31dfeda4beb1df2",
-   "bytes": 3536
+   "bytes": 3536,
+   "versione": "0.3.0"
   },
   "mcpgarden-bandi": {
    "file": "skills/mcpgarden-bandi/SKILL.md",
    "sha256": "7fd3971fcb5f050e6660a63a2ac9513fb459ae56231e87c178428e84dd49db80",
-   "bytes": 3938
+   "bytes": 3938,
+   "versione": "0.3.0"
   },
   "mcpgarden-compliance-screening": {
    "file": "skills/mcpgarden-compliance-screening/SKILL.md",
    "sha256": "2a705ce37bb29c5b63d00ab41007c27b054bfb93f4762cb4904eedeee4249b0c",
-   "bytes": 3342
+   "bytes": 3342,
+   "versione": "0.3.0"
   },
   "mcpgarden-data-utils": {
    "file": "skills/mcpgarden-data-utils/SKILL.md",
    "sha256": "6d82c18b4f2f31c594ab0445b4fe5d0056b97f0f262a5a34e2cfdc867477b906",
-   "bytes": 3640
+   "bytes": 3640,
+   "versione": "0.3.0"
   },
   "mcpgarden-dati-pubblici-italiani": {
    "file": "skills/mcpgarden-dati-pubblici-italiani/SKILL.md",
    "sha256": "c418cded5c77687640f160b3f688042f54afbe3707d86ab089891bb5027305b4",
-   "bytes": 4392
+   "bytes": 4392,
+   "versione": "0.3.0"
   },
   "mcpgarden-eu-data": {
    "file": "skills/mcpgarden-eu-data/SKILL.md",
    "sha256": "79b031b806a8aebc0eec3032c3bb3eaf70e5a5de2d85fac46f81e3e4ae2eff4c",
-   "bytes": 3457
+   "bytes": 3457,
+   "versione": "0.3.0"
   },
   "mcpgarden-food-products": {
    "file": "skills/mcpgarden-food-products/SKILL.md",
    "sha256": "972526363ff72aa002c4202940b3fa458c95a9a506f2da32fcc890ef1c640291",
-   "bytes": 4420
+   "bytes": 4420,
+   "versione": "0.3.0"
   },
   "mcpgarden-imprese-lookup": {
    "file": "skills/mcpgarden-imprese-lookup/SKILL.md",
    "sha256": "7ef6365e00e3b005f8652fd257c8dce2ec9f76d23136ab660838bbf3eba2d57e",
-   "bytes": 4362
+   "bytes": 4362,
+   "versione": "0.3.0"
   },
   "mcpgarden-media-ai": {
    "file": "skills/mcpgarden-media-ai/SKILL.md",
    "sha256": "724ede381dc2ea0e4d48deebd1de952d4a38f4fee325253e452e0e8a916cf314",
-   "bytes": 3499
+   "bytes": 3499,
+   "versione": "0.3.0"
   },
   "mcpgarden-web-intelligence": {
    "file": "skills/mcpgarden-web-intelligence/SKILL.md",
    "sha256": "670bfabad83e30b35f69335ab271dc7ae93c271a0c19c686df2311705f05b4e4",
-   "bytes": 4069
+   "bytes": 4069,
+   "versione": "0.3.0"
   },
   "mcpgarden-webcam": {
    "file": "skills/mcpgarden-webcam/SKILL.md",
    "sha256": "996a615db87c34764550e804f01912c101955a60560131528b4c682cb89c3c37",
-   "bytes": 3907
+   "bytes": 3907,
+   "versione": "0.3.0"
   },
   "mcpgarden-webcam-meteo": {
    "file": "skills/mcpgarden-webcam-meteo/SKILL.md",
    "sha256": "de30ad4ced2996a9842f35ae7fd6b7bff7bd3c7edb62b835520737155da2a224",
-   "bytes": 3740
+   "bytes": 3740,
+   "versione": "0.3.0"
   },
   "mcpgarden": {
    "file": "skills/mcpgarden/SKILL.md",
    "sha256": "da80f2e371d23650f59186da3f9b0fcc60ae74a64dabea65a9633f7e95770cd0",
-   "bytes": 23785
+   "bytes": 23785,
+   "versione": null
   }
  }
 }

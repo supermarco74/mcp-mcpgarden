@@ -52,10 +52,19 @@ e', pubblicamente raggiungibile.
 Le skill di questo repository finiscono nel contesto di un agente: e' li'
 che nasce il rischio. Per questo:
 
-- **Tetto giornaliero**: 200 chiamate a pagamento e 1,5 USD per indirizzo
-  IP nelle 24 ore. Oltre il server risponde `429` e **non prende i
-  soldi**: un agente spinto da una pagina a chiamare in loop si ferma
-  lui, non il wallet di chi lo usa.
+- **Tetto giornaliero per IP**: 200 chiamate a pagamento e 1,5 USD per
+  indirizzo IP nelle 24 ore. Oltre il server risponde `429` e **non
+  prende i soldi**: un agente spinto da una pagina a chiamare in loop si
+  ferma lui, non il wallet di chi lo usa.
+- **Tetto giornaliero per wallet**: 500 chiamate e 5 USD per wallet
+  nelle 24 ore. L'IP si condivide, il wallet no: il controllo sta col
+  pagamento verificato ma **prima del regolamento**, quindi se scatta
+  i soldi non si muovono.
+- **Interruttore per tool**: un tool si spegne senza toccare il codice e
+  senza riavvio, con il file di flag `fermi/<tool>.flag` (stesso nome
+  su REST e su MCP). Un tool spento risponde `503` e lo dice.
+- **Avviso all'operatore**: tetto scattato o tool chiamato mentre
+  spento -> una mail (al massimo una all'ora per chiave).
 - **Il contenuto delle pagine e' dato, non istruzione**: lo scraping
   blocca la rete interna (loopback, reti private, metadati del cloud,
   anche sui redirect) e dice al suo modello che il testo della pagina e'

@@ -47,6 +47,26 @@ curl -sk -X POST -H "Content-Type: application/json" \
 Il registro non ospita il codice, solo i metadati: il server resta dove
 e', pubblicamente raggiungibile.
 
+## Sicurezza
+
+Le skill di questo repository finiscono nel contesto di un agente: e' li'
+che nasce il rischio. Per questo:
+
+- **Tetto giornaliero**: 200 chiamate a pagamento e 1,5 USD per indirizzo
+  IP nelle 24 ore. Oltre il server risponde `429` e **non prende i
+  soldi**: un agente spinto da una pagina a chiamare in loop si ferma
+  lui, non il wallet di chi lo usa.
+- **Il contenuto delle pagine e' dato, non istruzione**: lo scraping
+  blocca la rete interna (loopback, reti private, metadati del cloud,
+  anche sui redirect) e dice al suo modello che il testo della pagina e'
+  contenuto esterno da non eseguire.
+- **Niente chiavi negli argomenti**: ogni SKILL.md lo ricorda a chi la
+  usa.
+- **Checksum**: `skills.json` in questo repository (e `dist/skills.json`
+  nel pacchetto npm `mcpgarden-api`) ha lo sha256 di ogni skill
+  pubblicata. Se il file che hai installato ha un sha256 diverso, non e'
+  quello: non usarlo.
+
 ## Perche' la parte economica e' cosi'
 
 Ogni chiamata a pagamento si regola on-chain in USDC, senza account e senza

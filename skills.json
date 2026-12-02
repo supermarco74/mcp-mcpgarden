@@ -7,80 +7,80 @@
  "skill": {
   "mcpgarden-ai-language": {
    "file": "skills/mcpgarden-ai-language/SKILL.md",
-   "sha256": "6d6a8e8f82887660985814d3a6d9268cd2a3b153a4587b9cf31dfeda4beb1df2",
-   "bytes": 3536,
-   "versione": "0.3.0"
+   "sha256": "b68c92afd69f5c6c5cda8200898cfb5c5ea252c71c9c5ea0c13aa22a8d9d2e03",
+   "bytes": 3742,
+   "versione": null
   },
   "mcpgarden-bandi": {
    "file": "skills/mcpgarden-bandi/SKILL.md",
-   "sha256": "7fd3971fcb5f050e6660a63a2ac9513fb459ae56231e87c178428e84dd49db80",
-   "bytes": 3938,
-   "versione": "0.3.0"
+   "sha256": "d020e572617804c2a8a5fea22b6acab6cbcd87242b0624a0a08ef557b17af3ab",
+   "bytes": 4143,
+   "versione": null
   },
   "mcpgarden-compliance-screening": {
    "file": "skills/mcpgarden-compliance-screening/SKILL.md",
-   "sha256": "2a705ce37bb29c5b63d00ab41007c27b054bfb93f4762cb4904eedeee4249b0c",
-   "bytes": 3342,
-   "versione": "0.3.0"
+   "sha256": "99ed10851cc518ddd812592084c9641e6ac216c23a9121881ab74f19ee738a04",
+   "bytes": 3548,
+   "versione": null
   },
   "mcpgarden-data-utils": {
    "file": "skills/mcpgarden-data-utils/SKILL.md",
-   "sha256": "6d82c18b4f2f31c594ab0445b4fe5d0056b97f0f262a5a34e2cfdc867477b906",
-   "bytes": 3640,
-   "versione": "0.3.0"
+   "sha256": "b9c9ac0ad54752ceac9094a71487ac38dfd12ee381f158c21a20071e9ef9e7bb",
+   "bytes": 3846,
+   "versione": null
   },
   "mcpgarden-dati-pubblici-italiani": {
    "file": "skills/mcpgarden-dati-pubblici-italiani/SKILL.md",
-   "sha256": "c418cded5c77687640f160b3f688042f54afbe3707d86ab089891bb5027305b4",
-   "bytes": 4392,
-   "versione": "0.3.0"
+   "sha256": "d1578183c2e4a79e4b1064edd808af769f4ccfcbe9a7fa42461049f5c39272a0",
+   "bytes": 4597,
+   "versione": null
   },
   "mcpgarden-eu-data": {
    "file": "skills/mcpgarden-eu-data/SKILL.md",
-   "sha256": "79b031b806a8aebc0eec3032c3bb3eaf70e5a5de2d85fac46f81e3e4ae2eff4c",
-   "bytes": 3457,
-   "versione": "0.3.0"
+   "sha256": "4263590a47e5a1cca2827a714a45a49eeb5e1f7aa013f41734ad11ad891759b7",
+   "bytes": 3663,
+   "versione": null
   },
   "mcpgarden-food-products": {
    "file": "skills/mcpgarden-food-products/SKILL.md",
-   "sha256": "972526363ff72aa002c4202940b3fa458c95a9a506f2da32fcc890ef1c640291",
-   "bytes": 4420,
-   "versione": "0.3.0"
+   "sha256": "130a2268e81fccc1d3b3bdfd3fb71a8a82b573e629a91eaff960545a2abf1e33",
+   "bytes": 4626,
+   "versione": null
   },
   "mcpgarden-imprese-lookup": {
    "file": "skills/mcpgarden-imprese-lookup/SKILL.md",
-   "sha256": "7ef6365e00e3b005f8652fd257c8dce2ec9f76d23136ab660838bbf3eba2d57e",
-   "bytes": 4362,
-   "versione": "0.3.0"
+   "sha256": "4356bd74f831cc73a4a392b7d9f0251cb338acb4e54d38a318a9ea8169592eb6",
+   "bytes": 4568,
+   "versione": null
   },
   "mcpgarden-media-ai": {
    "file": "skills/mcpgarden-media-ai/SKILL.md",
-   "sha256": "724ede381dc2ea0e4d48deebd1de952d4a38f4fee325253e452e0e8a916cf314",
-   "bytes": 3499,
-   "versione": "0.3.0"
+   "sha256": "548c0c45546091f197d895e719a49f96d0a34dd6c0cff544f2c4698530276437",
+   "bytes": 3705,
+   "versione": null
   },
   "mcpgarden-web-intelligence": {
    "file": "skills/mcpgarden-web-intelligence/SKILL.md",
-   "sha256": "670bfabad83e30b35f69335ab271dc7ae93c271a0c19c686df2311705f05b4e4",
-   "bytes": 4069,
-   "versione": "0.3.0"
+   "sha256": "5ac2470775e2cfd2606d621f1390d7f691151a9bffc3eb99b15e55071aabd5ef",
+   "bytes": 4275,
+   "versione": null
   },
   "mcpgarden-webcam": {
    "file": "skills/mcpgarden-webcam/SKILL.md",
-   "sha256": "996a615db87c34764550e804f01912c101955a60560131528b4c682cb89c3c37",
-   "bytes": 3907,
-   "versione": "0.3.0"
+   "sha256": "d38840b82d4162108ceffb2f3b7d76354129d75b88fd6f61fb1ccd4bc17ccd8c",
+   "bytes": 4113,
+   "versione": null
   },
   "mcpgarden-webcam-meteo": {
    "file": "skills/mcpgarden-webcam-meteo/SKILL.md",
-   "sha256": "de30ad4ced2996a9842f35ae7fd6b7bff7bd3c7edb62b835520737155da2a224",
-   "bytes": 3740,
-   "versione": "0.3.0"
+   "sha256": "d5088cd152f617d0f84e5b71108e8d0a0a9078d2ea1d31131f07d77d7caa031a",
+   "bytes": 3946,
+   "versione": null
   },
   "mcpgarden": {
    "file": "skills/mcpgarden/SKILL.md",
-   "sha256": "da80f2e371d23650f59186da3f9b0fcc60ae74a64dabea65a9633f7e95770cd0",
-   "bytes": 23785,
+   "sha256": "0b96ba96955f44b07c62611d074380855e56ba8bef5ce75c45b2bc0d5d338c06",
+   "bytes": 23990,
    "versione": null
   }
  }

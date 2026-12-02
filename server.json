@@ -1,19 +1,19 @@
 {
- "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
- "name": "io.github.supermarco74/mcp-mcpgarden",
- "title": "Dati ufficiali italiani per agenti",
- "description": "Dati italiani ufficiali, bandi pubblici e inferenza LLM per agenti. Pagamento x402 (USDC) o credito.",
- "repository": {
-  "url": "https://github.com/supermarco74/mcp-mcpgarden",
-  "source": "github",
-  "id": "1476894039"
- },
- "version": "0.1.0",
- "websiteUrl": "https://mcpgarden.com",
- "remotes": [
-  {
-   "type": "streamable-http",
-   "url": "https://mcp.mcpgarden.com/mcp"
-  }
- ]
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.supermarco74/mcp-mcpgarden",
+  "title": "Dati ufficiali italiani per agenti",
+  "description": "Dati italiani ufficiali, bandi, imprese e servizi AI per agenti. Pagamento x402 (USDC) o credito.",
+  "repository": {
+    "url": "https://github.com/supermarco74/mcp-mcpgarden",
+    "source": "github",
+    "id": "1476894039"
+  },
+  "version": "0.2.0",
+  "websiteUrl": "https://mcpgarden.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.mcpgarden.com/mcp"
+    }
+  ]
 }

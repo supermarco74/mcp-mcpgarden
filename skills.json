@@ -6,68 +6,68 @@
  "skill": {
   "mcpgarden-ai-language": {
    "file": "skills/mcpgarden-ai-language/SKILL.md",
-   "sha256": "01cbb2617cd39d9a0da3625a5262f4b4129882c2e333384c12c3a897023dab19",
-   "bytes": 3454
+   "sha256": "6d6a8e8f82887660985814d3a6d9268cd2a3b153a4587b9cf31dfeda4beb1df2",
+   "bytes": 3536
   },
   "mcpgarden-bandi": {
    "file": "skills/mcpgarden-bandi/SKILL.md",
-   "sha256": "9244678965d22627e19bc9f44e36cfb92cc7d3441f6a4fb76d6cf6c25a2afce9",
-   "bytes": 3850
+   "sha256": "7fd3971fcb5f050e6660a63a2ac9513fb459ae56231e87c178428e84dd49db80",
+   "bytes": 3938
   },
   "mcpgarden-compliance-screening": {
    "file": "skills/mcpgarden-compliance-screening/SKILL.md",
-   "sha256": "1dbe9da99c58687f25ee64c1b5d4c2fccdfb37a91c5581a27dfb014f35ec189e",
-   "bytes": 3260
+   "sha256": "2a705ce37bb29c5b63d00ab41007c27b054bfb93f4762cb4904eedeee4249b0c",
+   "bytes": 3342
   },
   "mcpgarden-data-utils": {
    "file": "skills/mcpgarden-data-utils/SKILL.md",
-   "sha256": "0792219e8d52b22dca9dbcea36a48f8697e704b3b7daf3ad9a3a3b784ea8403b",
-   "bytes": 3558
+   "sha256": "6d82c18b4f2f31c594ab0445b4fe5d0056b97f0f262a5a34e2cfdc867477b906",
+   "bytes": 3640
   },
   "mcpgarden-dati-pubblici-italiani": {
    "file": "skills/mcpgarden-dati-pubblici-italiani/SKILL.md",
-   "sha256": "da169bde9c69cb13e56f2e63c9c5c12b9332fcdf3a74bd3245ee761de969a54c",
-   "bytes": 4304
+   "sha256": "c418cded5c77687640f160b3f688042f54afbe3707d86ab089891bb5027305b4",
+   "bytes": 4392
   },
   "mcpgarden-eu-data": {
    "file": "skills/mcpgarden-eu-data/SKILL.md",
-   "sha256": "722bc5ef6c4869f63f1c23addb274501db382a9bf1bad535772171943a2ee25f",
-   "bytes": 3375
+   "sha256": "79b031b806a8aebc0eec3032c3bb3eaf70e5a5de2d85fac46f81e3e4ae2eff4c",
+   "bytes": 3457
   },
   "mcpgarden-food-products": {
    "file": "skills/mcpgarden-food-products/SKILL.md",
-   "sha256": "86302f60fb140d8b104edab5aeea5c4a2b4a2590ab609c6b79bfa0560d92173a",
-   "bytes": 4338
+   "sha256": "972526363ff72aa002c4202940b3fa458c95a9a506f2da32fcc890ef1c640291",
+   "bytes": 4420
   },
   "mcpgarden-imprese-lookup": {
    "file": "skills/mcpgarden-imprese-lookup/SKILL.md",
-   "sha256": "da40b28417a20426545be06cecffdfdba34e2d5121959a85e413fae4e39db88e",
-   "bytes": 4280
+   "sha256": "7ef6365e00e3b005f8652fd257c8dce2ec9f76d23136ab660838bbf3eba2d57e",
+   "bytes": 4362
   },
   "mcpgarden-media-ai": {
    "file": "skills/mcpgarden-media-ai/SKILL.md",
-   "sha256": "6bbcce5d86fbf16ab639f1c3349e959f52a7a46641c2967266b34046cb0996b8",
-   "bytes": 3417
+   "sha256": "724ede381dc2ea0e4d48deebd1de952d4a38f4fee325253e452e0e8a916cf314",
+   "bytes": 3499
   },
   "mcpgarden-web-intelligence": {
    "file": "skills/mcpgarden-web-intelligence/SKILL.md",
-   "sha256": "59d41a344362889bd16a62923a17216e0dc41f38c511f6e1ed02f60d53be9303",
-   "bytes": 3987
+   "sha256": "670bfabad83e30b35f69335ab271dc7ae93c271a0c19c686df2311705f05b4e4",
+   "bytes": 4069
   },
   "mcpgarden-webcam": {
    "file": "skills/mcpgarden-webcam/SKILL.md",
-   "sha256": "918335eb950ff6a6ef47170d91c6a196b7e0801d809dfc392058988fccc088c2",
-   "bytes": 3825
+   "sha256": "996a615db87c34764550e804f01912c101955a60560131528b4c682cb89c3c37",
+   "bytes": 3907
   },
   "mcpgarden-webcam-meteo": {
    "file": "skills/mcpgarden-webcam-meteo/SKILL.md",
-   "sha256": "34ded707eee586d7175d6c1ae133a86c48e4028c50a3654f4638a016bcbdf7d5",
-   "bytes": 3658
+   "sha256": "de30ad4ced2996a9842f35ae7fd6b7bff7bd3c7edb62b835520737155da2a224",
+   "bytes": 3740
   },
   "mcpgarden": {
    "file": "skills/mcpgarden/SKILL.md",
-   "sha256": "faa69c23f8d1cda7d1ba4ba9e3a3c9563f9e8e55660688ebdd16db19c183c330",
-   "bytes": 23697
+   "sha256": "da80f2e371d23650f59186da3f9b0fcc60ae74a64dabea65a9633f7e95770cd0",
+   "bytes": 23785
   }
  }
 }

@@ -6,23 +6,27 @@ con x402 (USDC su Base o Solana) o con credito prepagato.
 - endpoint: https://mcp.mcpgarden.com/mcp
 - contratto API: https://api.mcpgarden.com/openapi.json
 - skill per ClawHub: https://api.mcpgarden.com/skill/SKILL.md
-- pagina: https://api.mcpgarden.com
+- skill per dominio: https://api.mcpgarden.com/skills/<nome>/SKILL.md
+- pagina: https://mcpgarden.com
 
-**Tool** (12): `itaref`, `bandi` e `chat` a pagamento; `comuni`,
-`comuni_codice`, `ateco`, `ateco_codice`, `riferimenti`, `giudizio`,
-`bandi_storico`, `mercato`, `partita_iva` liberi.
+**61 tool MCP**: 49 a pagamento, 12 liberi.
+
+Gratis: `comuni`, `comuni_codice`, `ateco`, `ateco_codice`, `riferimenti`, `bandi_storico`, `concorsi_storico`, `partita_iva`, `product_filter_count`, `aziende_filter_count`, `comuni_filter_count`, `domini`.
+
+A pagamento (x402 in USDC o credito prepagato): `itaref`, `bandi`, `bandi_dettaglio`, `concorsi`, `scrape`, `scrape_dati`, `immagine`, `traduzione`, `screenshot`, `dati`, `chat`, `nlp`, `token_verdict`, `dns_whois`, `email_check`, `security_headers`, `barcode`, `product_search`, `product_compare`, `product_allergeni_diete`, `product_eco_ranking`, `product_export`, `allergeni`, `product_filter_extract`, `aziende_filter_extract`, `comuni_filter_extract`, `product_ai`, `barcode_image`, `iban`, `pa`, `lei`, `sanctions_check`, `sec_bilancio`, `esef`, `comuni_ue`, `video`, `ocr`, `dataset_ue`, `imprese`, `webcam_lista`, `webcam_immagine`, `webcam_meteo`, `pdf`, `rpc_proxy`, `fx`, `utils`, `uptime`, `band_search`, `codice_fiscale`.
 
 ## Cosa serve per pubblicarlo nel registro MCP
 
 Pubblicato il **2026-11-29** come `io.github.supermarco74/mcp-mcpgarden`
-(status `active`). Flusso reale (il client `mcp-publisher` citato in
-precedenza non esiste più; il registro si alimenta via API):
+(status `active`), aggiornato il **2026-12-02**. Flusso reale (il client
+`mcp-publisher` citato in precedenza non esiste piu'; il registro si
+alimenta via API):
 
 1. Repository pubblico `supermarco74/mcp-mcpgarden` con `server.json` e
    questo README (il registro verifica che l'utente GitHub controlli lo
    spazio dei nomi `io.github.<utente>/<repo>`).
 2. Vincoli dello schema: `description` e `title` **max 100 caratteri**;
-   `repository.id` è l'ID numerico del repo GitHub.
+   `repository.id` e' l'ID numerico del repo GitHub.
 3. Pubblicazione:
 
 ```bash
@@ -39,11 +43,11 @@ curl -sk -X POST -H "Content-Type: application/json" \
 ```
 
 Il registro non ospita il codice, solo i metadati: il server resta dove
-è, pubblicamente raggiungibile.
+e', pubblicamente raggiungibile.
 
-## Perché la parte economica è così
+## Perche' la parte economica e' cosi'
 
 Ogni chiamata a pagamento si regola on-chain in USDC, senza account e senza
-carta. Il prezzo è in `config.PREZZI` e la sfida 402 che il server
-restituisce porta anche i metadati di scoperta (Bazaar), così il servizio
-è trovabile dagli agenti che cercano API pagabili.
+carta. Il prezzo e' in `config.PREZZI` e la sfida 402 che il server
+restituisce porta anche i metadati di scoperta (Bazaar), cosi' il servizio
+e' trovabile dagli agenti che cercano API pagabili.

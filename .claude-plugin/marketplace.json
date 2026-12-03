@@ -1,0 +1,39 @@
+{
+  "name": "mcpgarden",
+  "description": "Dati ufficiali italiani ed europei e servizi AI per agenti: 61 tool MCP su api.mcpgarden.com, a pagamento per chiamata con x402 (USDC su Base e Solana) o con credito prepagato.",
+  "owner": {
+    "name": "Marco Muratore",
+    "url": "https://github.com/supermarco74"
+  },
+  "plugins": [
+    {
+      "name": "mcpgarden",
+      "source": "./",
+      "description": "Le 12 skill per dominio (dati pubblici italiani ed europei, bandi, webcam, prodotti alimentari, imprese, OCR, video) e il server MCP con 61 tool a pagamento x402.",
+      "homepage": "https://mcpgarden.com",
+      "repository": "https://github.com/supermarco74/mcp-mcpgarden",
+      "license": "MIT",
+      "keywords": ["mcp", "x402", "dati-italiani", "bandi", "webcam", "agenti"],
+      "skills": [
+        "./skills/mcpgarden-ai-language",
+        "./skills/mcpgarden-bandi",
+        "./skills/mcpgarden-compliance-screening",
+        "./skills/mcpgarden-data-utils",
+        "./skills/mcpgarden-dati-pubblici-italiani",
+        "./skills/mcpgarden-eu-data",
+        "./skills/mcpgarden-food-products",
+        "./skills/mcpgarden-imprese-lookup",
+        "./skills/mcpgarden-media-ai",
+        "./skills/mcpgarden-web-intelligence",
+        "./skills/mcpgarden-webcam",
+        "./skills/mcpgarden-webcam-meteo"
+      ],
+      "mcpServers": {
+        "mcpgarden": {
+          "type": "http",
+          "url": "https://mcp.mcpgarden.com/mcp"
+        }
+      }
+    }
+  ]
+}

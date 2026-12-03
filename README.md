@@ -1,5 +1,7 @@
 # mcp-mcpgarden
 
+[![skills.sh](https://skills.sh/b/supermarco74/mcp-mcpgarden)](https://skills.sh/supermarco74/mcp-mcpgarden)
+
 Server MCP con i dati ufficiali italiani per agenti, a pagamento per chiamata
 con x402 (USDC su Base o Solana) o con credito prepagato.
 
@@ -9,6 +11,27 @@ con x402 (USDC su Base o Solana) o con credito prepagato.
   https://clawhub.ai/skills/mcpgarden-bandi e cosi' via
 - skill per dominio sul sito: https://api.mcpgarden.com/skills/<nome>/SKILL.md
 - pagina: https://mcpgarden.com
+
+## Installazione
+
+```bash
+# le 12 skill per dominio, con la CLI di skills.sh (OpenCode, Claude Code,
+# Codex, Cursor e altri 75 agenti)
+npx skills add supermarco74/mcp-mcpgarden
+
+# solo una skill
+npx skills add supermarco74/mcp-mcpgarden --skill mcpgarden-bandi
+
+# dal pacchetto npm: le skill sono dentro dist/skills/
+npm install -D skills mcpgarden-api && npx skills sync -y
+
+# il marketplace dei plugin Claude Code
+claude plugin marketplace add supermarco74/mcp-mcpgarden
+claude plugin install mcpgarden@mcpgarden
+```
+
+Le skill si possono anche prendere dal sito, come archivio:
+`https://api.mcpgarden.com/skill/agents-tools.zip`.
 
 **61 tool MCP**: 49 a pagamento, 12 liberi.
 

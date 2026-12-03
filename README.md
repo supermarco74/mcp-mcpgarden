@@ -8,7 +8,6 @@ con x402 (USDC su Base o Solana) o con credito prepagato.
 - skill su ClawHub, una per dominio (`mcpgarden-<dominio>`):
   https://clawhub.ai/skills/mcpgarden-bandi e cosi' via
 - skill per dominio sul sito: https://api.mcpgarden.com/skills/<nome>/SKILL.md
-- skill monolitica (solo sul sito): https://api.mcpgarden.com/skill/SKILL.md
 - pagina: https://mcpgarden.com
 
 **61 tool MCP**: 49 a pagamento, 12 liberi.

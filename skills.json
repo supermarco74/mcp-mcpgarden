@@ -76,12 +76,6 @@
    "sha256": "d5088cd152f617d0f84e5b71108e8d0a0a9078d2ea1d31131f07d77d7caa031a",
    "bytes": 3946,
    "versione": "0.4.0"
-  },
-  "mcpgarden": {
-   "file": "skills/mcpgarden/SKILL.md",
-   "sha256": "0b96ba96955f44b07c62611d074380855e56ba8bef5ce75c45b2bc0d5d338c06",
-   "bytes": 23990,
-   "versione": null
   }
  }
 }
